@@ -1,30 +1,26 @@
 # One Lab Skills
 
-Use Cardinal with an AI agent to look up graded cards and sealed products or draft copy in Cardinal’s voice.
+Use Cardinal with an AI agent to look up graded cards and sealed products for free.
 
 ## Look up prices
 
-Install [Cardinal](skills/cardinal/SKILL.md) with the [skills CLI](https://github.com/vercel-labs/skills).
+Install [Cardinal](skills/public-api/SKILL.md) with the [skills CLI](https://github.com/vercel-labs/skills).
 
 ```sh
-npx skills add onelabresearch/skills --skill cardinal
+npx skills add onelabresearch/skills --skill public-api
 ```
 
 Or paste this into an agent with web access.
 
-> Read https://raw.githubusercontent.com/onelabresearch/skills/main/skills/cardinal/SKILL.md and compare the latest Cardinal reference closes for 1999 Pokémon Base Set Unlimited Charizard #4 in English, PSA 9 and PSA 10. Include dates and source links.
+> Read https://raw.githubusercontent.com/onelabresearch/skills/main/skills/public-api/SKILL.md and compare the latest Cardinal reference closes for 1999 Pokémon Game Charizard #4 First Edition Holo in English, PSA 9 and PSA 10. Include dates and source links.
 
 The [public pricing API](https://onelab.im/cardinal/agent-doc.txt) requires no account or key. It covers catalog matches, latest reference closes, and price history. It does not provide completed sales.
 
-## Write in Cardinal’s voice
+You can also [download the skill](https://raw.githubusercontent.com/onelabresearch/skills/main/skills/public-api/SKILL.md) and save it as `public-api/SKILL.md` in your agent’s skills directory.
 
-Install [Cardinal Brand](skills/cardinal-brand/SKILL.md) for X posts and product announcements.
+## Internal skills
 
-```sh
-npx skills add onelabresearch/skills --skill cardinal-brand
-```
-
-> Draft one Cardinal post for X explaining why a new sale may leave the daily price chart unchanged.
+[Cardinal Brand](internal/cardinal-brand/SKILL.md) is for One Lab’s editorial work. Internal skills are open source and kept outside the default installation directory.
 
 ## License
 
