@@ -1,5 +1,7 @@
 ---
 name: cardinal-brand
+metadata:
+  internal: true
 description: Draft or edit Cardinal posts for X, launch announcements, and short product copy in One Lab’s collector-focused voice. Use when writing as Cardinal or adapting a verified finding for its public channels.
 ---
 
