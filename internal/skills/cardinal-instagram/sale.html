@@ -13,6 +13,7 @@ button{background:#83dec0;color:#0d0f11;cursor:pointer}canvas{width:min(94vw,69v
 <label>Grade<input id="grade" placeholder="PSA 10"></label>
 <label>Venue<input id="venue" placeholder="Goldin"></label>
 <label>Sale price in USD<input id="amount" inputmode="decimal" placeholder="4026000"></label>
+<label>Sale date and time with zone (A)<input id="closed" placeholder="Dec 17, 2026 · 12:50 AM ET"></label>
 <label>Layout<select id="layout"><option>A · Spotlight</option><option>B · Sale ticket</option><option>C · Price first</option></select></label>
 <button id="save" disabled>Save PNG</button><small id="status">Use a tightly cropped slab. White margins are trimmed automatically.</small></main>
 <canvas width="1080" height="1440" id="post"></canvas>
@@ -68,8 +69,9 @@ function render(){
     for(let x of [202,878])for(let y of [155,1000])cross(x,y)
     slab(540,577,876,620)
     label(name+'   /   '+grade,540,1076,48,540)
-    label(price,540,1201,184,610,fg,'center',1000,-.065)
-    label('Sold at '+venue+'   ·   '+set,540,1310,32,480,mint)
+    label(price,540,1201,184,610,fg,'center',1000,-.042)
+    const closed=$('closed').value.trim()
+    label(['Sold at '+venue,set,closed].filter(Boolean).join('   ·   '),540,1308,closed?30:32,480,mint,'center',978,-.018)
   }else if(mode===1){
     rect(52,143,976,2,edge)
     slab(540,605,854,640)
