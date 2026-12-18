@@ -6,47 +6,61 @@ Use the public skill to look up prices for free. One Lab partners can
 
 ## Look up prices
 
-Install [Cardinal](public/skills/public-api/SKILL.md) with the [skills CLI](https://github.com/vercel-labs/skills).
+**Paste this into an agent with web access for a one-time lookup.**
+
+> Read https://onelab.im/cardinal/agent-doc.txt and ask me what to price.
+
+Replace “ask me what to price” with a question if you already have one.
+For example, “Compare PSA 9 and PSA 10 for 1999 English Pokémon Base Set
+1st Edition Charizard #4.”
+
+**For repeat lookups, give your agent this installation prompt.**
+
+> Install the public-api skill from https://github.com/onelabresearch/skills for Cardinal card and sealed product pricing. Ask me what to price.
+
+Or install [public-api](public/skills/public-api/SKILL.md) with the [skills CLI](https://github.com/vercel-labs/skills).
 
 ```sh
 npx skills add onelabresearch/skills --skill public-api
 ```
 
-Or paste this into an agent with web access.
-
-> Read https://raw.githubusercontent.com/onelabresearch/skills/main/public/skills/public-api/SKILL.md and compare the latest Cardinal reference closes for 1999 Pokémon Game Charizard #4 First Edition Holo in English, PSA 9 and PSA 10. Include dates and source links.
-
-The [public pricing API](https://onelab.im/cardinal/agent-doc.txt) requires no account or key. It covers catalog matches, latest reference closes, and price history. It does not provide completed sales.
-
-You can also [download the skill](https://raw.githubusercontent.com/onelabresearch/skills/main/public/skills/public-api/SKILL.md) and save it as `public-api/SKILL.md` in your agent’s skills directory.
+The [pricing guide](https://onelab.im/cardinal/agent-doc.txt) documents free
+access without an account or key. The skill covers identification, dated
+reference prices and history. For completed sales, use the [Cardinal app](https://cardinal.onelab.im/).
+If the API asks for sign-in, the agent should report the lookup as unavailable.
+Never paste credentials into a chat.
 
 ## Create Cardinal content
 
-This repository is public. The skills CLI hides skills with `metadata.internal: true`
-from default discovery. Anyone can read them on GitHub. Keep private briefs,
-unreleased details, photos and drafts outside this repository.
+Copy the prompt for the job. Each skill works on its own.
 
-| One Lab skill | Use it for |
-| --- | --- |
-| [cardinal-brand](internal/skills/cardinal-brand/SKILL.md) | X posts, captions, launch copy and editorial review |
-| [cardinal-design-system](internal/skills/cardinal-design-system/SKILL.md) | Editorial PNGs, image direction, marks, colors and typography |
-| [cardinal-instagram](internal/skills/cardinal-instagram/SKILL.md) | Three offline layouts for verified USD sales with real slab photos |
+### Instagram sale posts
 
-Run this in your agent’s project to install all three skills from GitHub.
-Keep the complete folders so the templates, logo and rendering scripts travel
-with the instructions.
+> Install https://github.com/onelabresearch/skills/tree/main/internal/skills/cardinal-instagram including SKILL.md and sale.html. Read the skill and ask me for a graded card photo and verified sale details. Use the built-in layouts to make a 1080 × 1440 Instagram PNG and caption for review.
 
-```sh
-INSTALL_INTERNAL_SKILLS=1 npx skills add onelabresearch/skills --skill cardinal-brand cardinal-design-system cardinal-instagram
-```
+### Brand voice and captions
 
-Try asking your agent to “Use cardinal-brand and cardinal-design-system to
-make a collector tip about checking the edition before comparing grades.
-Return an X post, a portrait graphic and alt text. Keep everything local.”
+> Install https://github.com/onelabresearch/skills/tree/main/internal/skills/cardinal-brand and read SKILL.md. Ask me for a topic and channel, then draft a Cardinal post or caption for review.
+
+### Editorial graphics
+
+> Install the full https://github.com/onelabresearch/skills/tree/main/internal/skills/cardinal-design-system folder including assets and scripts. Read SKILL.md and ask me for a topic and format. Make a branded PNG with alt text.
 
 Preview the [wide graphic](examples/wide.png) and [portrait graphic](examples/portrait.png).
 The design skill includes a Playwright renderer. Its CSS uses system fallbacks
 when Cardinal fonts are unavailable.
+
+### Install with the CLI
+
+The repository is public. The CLI hides internal skills from default discovery.
+Keep private briefs, photos and drafts outside this repository.
+
+```sh
+INSTALL_INTERNAL_SKILLS=1 npx skills add onelabresearch/skills --skill cardinal-instagram
+```
+
+For the other skills, replace `cardinal-instagram` with `cardinal-brand` or
+`cardinal-design-system`.
 
 ## Refresh the design assets
 
