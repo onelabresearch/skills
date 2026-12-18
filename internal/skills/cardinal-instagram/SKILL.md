@@ -7,6 +7,11 @@ metadata:
 
 # Cardinal Instagram · Big sale
 
+Cardinal is One Lab’s market data platform for trading card collectors.
+Use this skill to turn a real graded card photo and a verified completed
+USD sale into a 1080 × 1440 Instagram graphic and caption. Choose from
+three layouts. For tips or announcements, use `cardinal-design-system`.
+
 Use the adjacent [sale.html](sale.html) without redesigning it. When reading this file via raw GitHub, replace SKILL.md with sale.html at the same revision and download the complete file. It contains the logo, subset of Geist with its license, palette and layouts. No network or login is needed to run it.
 
 1. Obtain the actual slab photo and a confirmed completed sale. Match the printing, grade and visible certification number to the source. Ask for missing information. Never substitute reference prices, listings or bids for a sale. Prefer the final price including buyer premium and identify the basis in the caption. USD only.

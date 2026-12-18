@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Cardinal editorial graphic</title>
+<link rel="stylesheet" href="cardinal.css">
+<style>
+* { box-sizing: border-box }
+body {
+  margin: 0; height: 100vh; padding: 6vw; color: var(--fg);
+  background: var(--bg) var(--background-pattern) 0 0 / var(--background-pattern-size);
+  display: grid; grid-template-rows: auto 1fr auto; gap: 4vw;
+}
+header, footer { display: flex; align-items: center; gap: var(--gap-16) }
+header {
+  font: var(--type-weight-brand) 2.6vw var(--type-family-brand);
+  font-stretch: var(--type-stretch-brand); letter-spacing: var(--type-tracking-brand);
+}
+img { height: 3.5vw }
+main { align-self: center; min-width: 0; overflow-wrap: anywhere }
+#label, footer {
+  font: var(--type-weight-label) 2vw / var(--type-leading-label) var(--type-family-label);
+  letter-spacing: var(--type-tracking-label); text-transform: var(--type-transform-label);
+}
+#label { color: var(--accent-primary) }
+h1 {
+  margin: 2vw 0; text-wrap: balance; letter-spacing: -.04em;
+  font: var(--type-weight-heading) 7vw / 1.05 var(--type-family-heading);
+}
+#detail { max-width: 38ch; font: var(--type-weight-body) 3vw / var(--type-leading-body) var(--type-family-body) }
+footer { border-top: var(--divider); padding-top: 2vw; color: var(--fg-muted) }
+footer::before { content: ""; width: .8em; height: .8em; background: var(--accent-primary) }
+@media (orientation: portrait) {
+  body { padding: 8vw; gap: 6vw }
+  header { font-size: 4vw } img { height: 5vw }
+  #label, footer { font-size: 2.8vw }
+  h1 { font-size: 10vw; margin: 4vw 0 }
+  #detail { font-size: 4.5vw }
+}
+</style>
+<header><img src="mark.svg" alt="">CARDINAL</header>
+<main><div id="label"></div><h1 id="title"></h1><div id="detail"></div></main>
+<footer id="footer"></footer>
+</html>

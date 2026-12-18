@@ -2,10 +2,14 @@
 name: cardinal-brand
 metadata:
   internal: true
-description: Draft or edit Cardinal posts for X, launch announcements, and short product copy in One Lab’s collector-focused voice. Use when writing as Cardinal or adapting a verified finding for its public channels.
+description: Draft or edit Cardinal posts for X, Instagram captions, launch announcements, and short product copy in One Lab’s collector-focused voice. Use when writing as Cardinal or adapting a verified finding for its public channels.
 ---
 
 # Write as Cardinal
+
+Cardinal is One Lab’s market data platform for trading card collectors.
+Use this skill to turn a verified finding, product update or collector tip
+into an X post or Instagram caption for review.
 
 Write like a collector showing another collector something worth checking.
 Use plain language, concrete details, and a calm tone. Use “we” when One Lab
@@ -30,6 +34,15 @@ Default to a single post within 280 characters. Put the useful detail in
 the first line. Cut generic excitement, engagement bait, and unnecessary
 hashtags. Use a thread only when each post adds a distinct step or finding.
 Return copy ready for review. Leave publishing to the user.
+
+## Pair copy with an image
+
+For a tip or launch, let the image carry one short takeaway. Use the
+caption to add a practical next step. Supply alt text describing the
+important visual and any figures. Use cardinal-design-system when available
+for editorial art. For a verified completed sale, use cardinal-instagram
+with the real slab photo. Keep the sale date, venue, price basis and source
+in the caption.
 
 ## Examples
 
