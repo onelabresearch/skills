@@ -1,16 +1,16 @@
 # One Lab Skills
 
 Cardinal is One Lab’s market data platform for trading card collectors.
-Use the public skill to look up prices for free. One Lab partners can
+Use the public skill for price lookups. One Lab partners can
 [install the content skills](#create-cardinal-content) to make posts and graphics.
 
 ## Look up prices
 
 **Paste this into an agent with web access for a one-time lookup.**
 
-> Read https://onelab.im/cardinal/agent-doc.txt and ask me what to price.
+> Read and follow https://onelab.im/cardinal/agent-doc.txt for pricing.
 
-Replace “ask me what to price” with a question if you already have one.
+The agent will ask what to price. You can also append a question.
 For example, “Compare PSA 9 and PSA 10 for 1999 English Pokémon Base Set
 1st Edition Charizard #4.”
 
@@ -24,9 +24,8 @@ Or install [public-api](public/skills/public-api/SKILL.md) with the [skills CLI]
 npx skills add onelabresearch/skills --skill public-api
 ```
 
-The [pricing guide](https://onelab.im/cardinal/agent-doc.txt) documents free
-access without an account or key. The skill covers identification, dated
-reference prices and history. For completed sales, use the [Cardinal app](https://cardinal.onelab.im/).
+The skill uses the [pricing guide](https://onelab.im/cardinal/agent-doc.txt)
+for identification, dated reference prices and history. For completed sales, use the [Cardinal app](https://cardinal.onelab.im/).
 If the API asks for sign-in, the agent should report the lookup as unavailable.
 Never paste credentials into a chat.
 
