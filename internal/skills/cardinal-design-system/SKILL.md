@@ -1,11 +1,11 @@
 ---
 name: cardinal-design-system
-description: Create Cardinal editorial images, X graphics, Instagram tips, launch art and carousel slides using the One Lab visual system. For verified Instagram sale photos use cardinal-instagram.
+description: Create Cardinal dark UI graphics with a dark dotted canvas. Default for Instagram editorial posts, tips, launches and carousels. Use for X only when dark UI is requested.
 metadata:
   internal: true
 ---
 
-# Cardinal editorial images
+# Cardinal dark UI graphics
 
 Cardinal is One Lab’s market data platform for trading card collectors.
 Use this skill to turn a tip, announcement or verified observation into
@@ -13,7 +13,9 @@ a branded PNG for X or Instagram. The template, colors and logo are bundled.
 Download the complete skill folder, including `assets/` and `scripts/`.
 You can create graphics without access to Cardinal’s app repository.
 
-For captions, pair this with `cardinal-brand`. For a verified sale with a
+Use the requested style even when the platform differs. For cream Twitter/X
+graphics use `cardinal-twitter`. For UI light mode use `cardinal-ui-light`.
+For captions, pair this with `cardinal-brand`. For a standard Instagram sale with a
 graded card photo, use `cardinal-instagram`.
 
 Choose one collector question, product action or verified observation per image.
@@ -48,7 +50,7 @@ For generated art, describe the subject, light and crop. Request a text-free
 background with space for the headline. Composite the supplied photo, exact
 [mark](assets/mark.svg), type and any verified figures afterward. Preserve
 card artwork, labels and cases. Never generate evidence, UI screenshots or
-price paths. For a completed-sale Instagram graphic use the dedicated sale
+price paths. For a standard sale Instagram graphic use the dedicated sale
 renderer with the real slab photo.
 
 Inspect the PNG at phone size for clipping, contrast and accurate details.

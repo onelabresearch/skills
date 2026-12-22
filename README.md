@@ -33,6 +33,22 @@ Never paste credentials into a chat.
 
 Copy the prompt for the job. Each skill works on its own.
 
+### Choose a graphic style
+
+An explicit style takes priority over the platform.
+
+| Style | Skill | Default use |
+| --- | --- | --- |
+| Twitter / X | [cardinal-twitter](internal/skills/cardinal-twitter/SKILL.md) | Cream background, minimal charts and rankings |
+| UI dark | [cardinal-design-system](internal/skills/cardinal-design-system/SKILL.md) | Instagram editorial graphics with a dark dot grid |
+| UI light | [cardinal-ui-light](internal/skills/cardinal-ui-light/SKILL.md) | On request, pale dot grid and white panels |
+
+Install all three together with their templates.
+
+```sh
+INSTALL_INTERNAL_SKILLS=1 npx skills add onelabresearch/skills --skill cardinal-twitter cardinal-design-system cardinal-ui-light
+```
+
 ### Instagram sale posts
 
 > Install https://github.com/onelabresearch/skills/tree/main/internal/skills/cardinal-instagram including SKILL.md and sale.html. Read the skill and ask me for a graded card photo and verified sale details. Use the built-in layouts to make a 1080 × 1440 Instagram PNG and caption for review.
@@ -41,7 +57,7 @@ Copy the prompt for the job. Each skill works on its own.
 
 > Install https://github.com/onelabresearch/skills/tree/main/internal/skills/cardinal-brand and read SKILL.md. Ask me for a topic and channel, then draft a Cardinal post or caption for review.
 
-### Editorial graphics
+### Dark UI graphics
 
 > Install the full https://github.com/onelabresearch/skills/tree/main/internal/skills/cardinal-design-system folder including assets and scripts. Read SKILL.md and ask me for a topic and format. Make a branded PNG with alt text.
 
@@ -58,8 +74,7 @@ Keep private briefs, photos and drafts outside this repository.
 INSTALL_INTERNAL_SKILLS=1 npx skills add onelabresearch/skills --skill cardinal-instagram
 ```
 
-For the other skills, replace `cardinal-instagram` with `cardinal-brand` or
-`cardinal-design-system`.
+For captions or a single style, replace `cardinal-instagram` with `cardinal-brand` or a skill name from the table.
 
 ## Refresh the design assets
 

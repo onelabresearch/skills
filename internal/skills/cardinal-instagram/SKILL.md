@@ -1,6 +1,6 @@
 ---
 name: cardinal-instagram
-description: Render a 3:4 Cardinal Instagram sale post from a supplied graded card photo and verified USD sale using the bundled offline renderer.
+description: Unless another style is requested, render a 3:4 Cardinal Instagram sale post from a supplied graded card photo and verified USD sale using the bundled offline renderer.
 metadata:
   internal: true
 ---
@@ -10,7 +10,9 @@ metadata:
 Cardinal is One Lab’s market data platform for trading card collectors.
 Use this skill to turn a real graded card photo and a verified completed
 USD sale into a 1080 × 1440 Instagram graphic and caption. Choose from
-three layouts. For tips or announcements, use `cardinal-design-system`.
+three layouts. Explicit style requests take priority over this template.
+Use `cardinal-twitter` for cream, `cardinal-ui-light` for light UI and
+`cardinal-design-system` for custom dark UI. For tips or announcements, use `cardinal-design-system`.
 
 Use the adjacent [sale.html](sale.html) without redesigning it. When reading this file via raw GitHub, replace SKILL.md with sale.html at the same revision and download the complete file. It contains the logo, subset of Geist with its license, palette and layouts. No network or login is needed to run it.
 

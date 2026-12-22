@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="#171714" font-family="Inter,Arial,sans-serif">
+<title>Sample auction results</title>
+<desc>Illustrative values only. Four sales total $250,000.</desc>
+<rect width="1200" height="1200" fill="#F8F5EC"/>
+<path d="M60 131h1080M60 452h1080M60 1074h1080" stroke="#E5E1D6" stroke-width="3"/>
+<text x="60" y="96" font-size="46">Sample auction</text>
+<text x="1140" y="92" text-anchor="end" font-family="monospace" font-size="23">SAMPLE DATE</text>
+<text x="55" y="282" font-size="139" letter-spacing="-7">$250,000</text>
+<text x="60" y="345" font-size="38" fill="#706D63">Total across four sales</text>
+<g font-family="monospace" font-size="22" fill="#706D63">
+<text x="60" y="430">TOP 4 SALES</text>
+<text x="1140" y="430" text-anchor="end">SALE PRICE</text>
+</g>
+<g transform="translate(60 538)" font-size="41">
+<text>Sample item 1</text>
+<text x="1080" text-anchor="end">$100,000</text>
+<rect y="28" width="1080" height="22" fill="#E5E1D6"/>
+<rect y="28" width="1080" height="22"/>
+</g>
+<g transform="translate(60 688)" font-size="41">
+<text>Sample item 2</text>
+<text x="1080" text-anchor="end">$75,000</text>
+<rect y="28" width="1080" height="22" fill="#E5E1D6"/>
+<rect y="28" width="810" height="22"/>
+</g>
+<g transform="translate(60 838)" font-size="41">
+<text>Sample item 3</text>
+<text x="1080" text-anchor="end">$50,000</text>
+<rect y="28" width="1080" height="22" fill="#E5E1D6"/>
+<rect y="28" width="540" height="22"/>
+</g>
+<g transform="translate(60 988)" font-size="41">
+<text>Sample item 4</text>
+<text x="1080" text-anchor="end">$25,000</text>
+<rect y="28" width="1080" height="22" fill="#E5E1D6"/>
+<rect y="28" width="270" height="22"/>
+</g>
+<path transform="translate(60 1113) scale(.11)" d="M0 0H184V111H96V125H184V236H0Z"/>
+<text x="1140" y="1136" text-anchor="end" font-size="19" font-family="monospace">onelab.im/cardinal</text>
+</svg>

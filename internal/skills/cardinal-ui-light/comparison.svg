@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1440" viewBox="0 0 1080 1440">
+<title>Estimated English Charizard pull odds, 1999 and 2023</title>
+<defs>
+<pattern id="dot" width="24" height="24" patternUnits="userSpaceOnUse">
+<circle cx="12" cy="12" r="1.35" fill="#d5d8df"/>
+</pattern>
+<g id="row">
+<path transform="translate(0 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(19.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(39 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(58.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(78 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(97.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(117 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(136.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(156 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(175.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(195 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(214.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(234 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(253.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(273 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(292.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(312 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(331.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(351 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(370.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(390 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(409.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(429 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(448.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(468 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(487.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(507 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(526.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(546 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(565.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(585 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(604.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(624 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(643.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(663 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(682.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(702 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(721.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(741 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(760.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(780 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(799.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(819 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(838.5 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+<path transform="translate(858 0)" d="M0 0h14v3H0zM0 5h14v21H0zM0 28h14v3H0z"/>
+</g>
+</defs>
+<rect width="100%" height="100%" fill="#f8f9fb"/>
+<rect width="100%" height="100%" fill="url(#dot)"/>
+<path d="M64 61h31v18H80v3h15v19H64Z" fill="#16181b"/>
+<text x="110" y="94" style="font-family:Inter,Arial,sans-serif;font-size:36px;font-weight:600;letter-spacing:-0.04em;text-anchor:start" fill="#16181b">Cardinal</text>
+<text x="1016" y="91" style="font-family:DM Mono,monospace;font-size:26px;font-weight:400;letter-spacing:0em;text-anchor:end" fill="#60646b">1999 vs 2023</text>
+<text x="58" y="240" style="font-family:Inter,Arial,sans-serif;font-size:102px;font-weight:550;letter-spacing:-0.065em;text-anchor:start" fill="#16181b">How hard is it to</text>
+<text x="58" y="345" style="font-family:Inter,Arial,sans-serif;font-size:102px;font-weight:550;letter-spacing:-0.065em;text-anchor:start" fill="#16181b">pull Charizard?</text>
+<text x="64" y="414" style="font-family:Inter,Arial,sans-serif;font-size:35px;font-weight:420;letter-spacing:-0.03em;text-anchor:start" fill="#60646b">Estimated odds per English booster pack</text>
+<rect x="64" y="460" width="952" height="272" fill="white" stroke="#cbd0d8" stroke-width="2"/>
+<text x="102" y="522" style="font-family:DM Mono,monospace;font-size:25px;font-weight:450;letter-spacing:0em;text-anchor:start" fill="#16181b">1999</text>
+<text x="102" y="577" style="font-family:Inter,Arial,sans-serif;font-size:41px;font-weight:550;letter-spacing:-0.04em;text-anchor:start" fill="#16181b">Base Set</text>
+<text x="102" y="623" style="font-family:Inter,Arial,sans-serif;font-size:31px;font-weight:420;letter-spacing:-0.025em;text-anchor:start" fill="#60646b">Charizard holo #4</text>
+<text x="978" y="588" style="font-family:Inter,Arial,sans-serif;font-size:84px;font-weight:560;letter-spacing:-0.065em;text-anchor:end" fill="#16181b">1 in 45</text>
+<use xlink:href="#row" x="104" y="662" fill="#16181b"/>
+<rect x="64" y="762" width="952" height="440" fill="white" stroke="#cbd0d8" stroke-width="2"/>
+<text x="102" y="824" style="font-family:DM Mono,monospace;font-size:25px;font-weight:450;letter-spacing:0em;text-anchor:start" fill="#204feb">2023</text>
+<text x="102" y="879" style="font-family:Inter,Arial,sans-serif;font-size:41px;font-weight:550;letter-spacing:-0.04em;text-anchor:start" fill="#16181b">Scarlet &amp; Violet—151</text>
+<text x="102" y="925" style="font-family:Inter,Arial,sans-serif;font-size:31px;font-weight:420;letter-spacing:-0.025em;text-anchor:start" fill="#60646b">Charizard ex #199 · SIR</text>
+<text x="978" y="890" style="font-family:Inter,Arial,sans-serif;font-size:84px;font-weight:560;letter-spacing:-0.065em;text-anchor:end" fill="#204feb">1 in 225</text>
+<use xlink:href="#row" x="104" y="964" fill="#204feb"/>
+<use xlink:href="#row" x="104" y="1006" fill="#204feb"/>
+<use xlink:href="#row" x="104" y="1048" fill="#204feb"/>
+<use xlink:href="#row" x="104" y="1090" fill="#204feb"/>
+<use xlink:href="#row" x="104" y="1132" fill="#204feb"/>
+<text x="64" y="1266" style="font-family:Inter,Arial,sans-serif;font-size:26px;font-weight:430;letter-spacing:-0.02em;text-anchor:start" fill="#60646b">Base Set assumes 1 holo in 3 packs and 15 equally likely holos (OG Cards).</text>
+<text x="64" y="1304" style="font-family:Inter,Arial,sans-serif;font-size:26px;font-weight:430;letter-spacing:-0.02em;text-anchor:start" fill="#60646b">151 estimate based on TCGplayer’s study of 1,500+ packs.</text>
+<path stroke="#bac0ca" stroke-width="2" d="M64 1336h952"/>
+<text x="64" y="1394" style="font-family:DM Mono,monospace;font-size:26px;font-weight:400;letter-spacing:0em;text-anchor:start" fill="#16181b">onelab.im/cardinal</text>
+</svg>
