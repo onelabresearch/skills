@@ -51,10 +51,12 @@ INSTALL_INTERNAL_SKILLS=1 npx skills add onelabresearch/skills --skill cardinal-
 
 ### TikTok remixes
 
+Anyone can install this skill by name. Rendering requires Python 3.9+ and FFmpeg with ffprobe, libx264, AAC and drawtext. The agent chooses and checks each crop before export.
+
 > Install the full [tiktok-remix](https://github.com/onelabresearch/skills/tree/main/internal/skills/tiktok-remix) folder including scripts/remix.py. Clean the app UI from my clips, stitch the reveals and reactions, keep original sound and creator credit, and check the vertical MP4 before returning it.
 
 ```sh
-INSTALL_INTERNAL_SKILLS=1 npx skills add onelabresearch/skills --skill tiktok-remix
+npx skills add onelabresearch/skills --skill tiktok-remix
 ```
 
 ### Instagram sale posts
