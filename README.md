@@ -49,6 +49,14 @@ Install all three together with their templates.
 INSTALL_INTERNAL_SKILLS=1 npx skills add onelabresearch/skills --skill cardinal-twitter cardinal-design-system cardinal-ui-light
 ```
 
+### TikTok remixes
+
+> Install the full [tiktok-remix](https://github.com/onelabresearch/skills/tree/main/internal/skills/tiktok-remix) folder including scripts/remix.py. Clean the app UI from my clips, stitch the reveals and reactions, keep original sound and creator credit, and check the vertical MP4 before returning it.
+
+```sh
+INSTALL_INTERNAL_SKILLS=1 npx skills add onelabresearch/skills --skill tiktok-remix
+```
+
 ### Instagram sale posts
 
 > Install https://github.com/onelabresearch/skills/tree/main/internal/skills/cardinal-instagram including SKILL.md and sale.html. Read the skill and ask me for a graded card photo and verified sale details. Use the built-in layouts to make a 1080 × 1440 Instagram PNG and caption for review.
