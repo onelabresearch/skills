@@ -71,10 +71,11 @@ def render(plan, output, preview):
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-n", *inputs,
                     "-filter_complex_threads", "3", "-filter_complex", ";".join(graph),
                     "-map", "[v]", "-map", "[a]", "-map_metadata", "-1", "-map_chapters", "-1",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-threads", "4",
+                    "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-threads", "4",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(output)], check=True)
     v, a = probe(output)["streams"]
     if (int(v["nb_frames"]) != total or abs(float(a["duration"])-total/30) > 1/30
+            or v["avg_frame_rate"] != "30/1" or abs(float(v["duration"])-total/30) > 0.001
             or frame_size(v) != (width, width*16//9)):
         raise RuntimeError("Check output timing or size before delivery")
     print(f"{output} • {total} frames • {total/30:.3f}s")
